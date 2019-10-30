@@ -1,5 +1,5 @@
 Date/Location: DD-MMM-YYYY, LOCATION
-Attendees: [Initials or other well-known unique identifiers are okay]    Example: John (JN), Anderson (AN), Richard (RC)
+Attendees: [Initials or other well-known unique identifiers are okay]    Example: Farlina Barik Easha (FBE), Farzia Chowdhury(FC), Md Ramjanul Islam Akkhar (Akk)
 Start Time: [exact!]
 End Time: [exact!]
 
