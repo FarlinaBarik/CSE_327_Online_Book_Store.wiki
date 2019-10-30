@@ -1,6 +1,6 @@
 Meeting Agenda
 
-Date/Location: 30-October-2019 at 11:30 in SAC203
+Date/Location: 29-October-2019 at 11:30 in NSU Library
 
 Information Updates/Reminders
 
@@ -17,6 +17,9 @@ Decisions Needed
 Decision about the programming language that the team will use in the project.
 
 Decision about the tools/frameworks (for implementation purposes) that the team will use in the project.
+
+Decision about the GPS/AI use in the project.
+
 
 
 General Items
@@ -35,4 +38,5 @@ Allocate two team members to check coding standards. They should come up with at
 
 Allocate one/two team members to check documentation tool. They should come up with 1/2 tools (with details of how to use the tool) for documentation of source code.
 
+Allocate 0ne team member to update the meeting agenda,meeting minutes and SRS to the git hub wiki.
 
