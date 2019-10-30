@@ -1,6 +1,6 @@
 Meeting Agenda
 
-Date/Location: 29-October-2019 at 11:30 in NSU Library
+Date/Location: 29-October-2019 at 4:30 in NSU Library
 
 Information Updates/Reminders
 
