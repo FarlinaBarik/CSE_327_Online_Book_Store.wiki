@@ -1,7 +1,7 @@
-Date/Location: 30-10-2019, NSU Library
-Attendees:Example: Farlina Barik Easha (FBE), Farzia Chowdhury(FC), Md Ramjanul Islam Akkhar (Akk)
-Start Time: [1:00  pm]
-End Time: [2:30 pm]
+* Date/Location: 30-10-2019, NSU Library
+* Attendees:Example: Farlina Barik Easha (FBE), Farzia Chowdhury(FC), Md Ramjanul Islam Akkhar (Akk)
+* Start Time: [1:00  pm]
+* End Time: [2:30 pm]
 
 Decisions
 =========
