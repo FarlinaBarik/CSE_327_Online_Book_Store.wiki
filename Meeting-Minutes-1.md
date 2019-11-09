@@ -6,12 +6,10 @@
 Decisions
 =========
 * [List of decisions]
- 1.Farlina Barik Easha 
- Search and learn about coding standard and find 2 coding standard. 
- 2.Farzia Chowdhury * 
- Search and learn about documentation tool. 
- 3.Md.Ramjanul Islam Akkhar
-Search and learn about coding standard and find 2 coding standard. 
+* 1.Farlina Barik Easha: Search and learn about coding standard and find 2 coding standard. 
+* 2.Farzia Chowdhury : Search and learn about documentation tool. 
+* 3.Md.Ramjanul Islam Akkhar : Search and learn about coding standard and find 2 coding standard. 
+
 ***
 
 
@@ -20,16 +18,16 @@ Search and learn about coding standard and find 2 coding standard.
 
 Actions
 =======
-Action 1: Searching coding standard
-Action 2: Selecting documentation tool
+* Action 1: Searching coding standard
+* Action 2: Selecting documentation tool
 
 
 ***
 
-Action         Allocated team member(s)        Deadline
-Action-1               FBE                      3/11/2019
-Action-2               AKK                      3/11/2019
-Action-3               FC                       3/12/2019
+* Action         Allocated team member(s)        Deadline
+* Action-1               FBE                      3/11/2019
+* Action-2               AKK                      3/11/2019
+* Action-3               FC                       3/12/2019
 
 
 
