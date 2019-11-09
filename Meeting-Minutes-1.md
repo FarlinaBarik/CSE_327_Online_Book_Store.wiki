@@ -6,12 +6,14 @@
 Decisions
 =========
 * [List of decisions]
-1.Farlina Barik Easha 
-Search and learn about coding standard and find 2 coding standard. 
+ 1.Farlina Barik Easha 
+ Search and learn about coding standard and find 2 coding standard. 
 2.Farzia Chowdhury 
-Search and learn about documentation tool. 
-3.Md.Ramjanul Islam Akkhar
+ Search and learn about documentation tool. 
+ 3.Md.Ramjanul Islam Akkhar
 Search and learn about coding standard and find 2 coding standard. 
+***
+
 
 **********[update of process document]**********
 1.Already opened an account in git,trello and slack.
@@ -31,3 +33,5 @@ Action-3               FC                       3/12/2019
 
 
 
+
+***
