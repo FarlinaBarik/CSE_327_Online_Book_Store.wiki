@@ -1,1 +1,1 @@
-https://github.com/FarlinaBarik/CSE_327_Online_Book_Store/blob/master/GIT.docx
+https://github.com/FarlinaBarik/CSE_327_Online_Book_Store/blob/master/coding%20standard.pdf
