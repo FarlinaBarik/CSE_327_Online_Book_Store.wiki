@@ -6,11 +6,11 @@
 Decisions
 =========
 * [List of decisions]
-* Farlina Barik Easha:  UI of Register,login, Search book,Book suggestion.
-* Farzia Chowdhury :  UI of Order books,payment for books.
-* Md.Ramjanul Islam Akkhar : UI of Insert book,Review books.
-* All the team members will do E-R diagram and database schema together.
+
+* All the team members decided all 3 of us will do E-R diagram and database schema together.
+
 * php documentor would be used for documentation tool.
+
 * The coding standard which will be used is described in in number 1 and 5 in coding standard document. 
 
 
