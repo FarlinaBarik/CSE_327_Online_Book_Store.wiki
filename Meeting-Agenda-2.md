@@ -11,6 +11,7 @@ The next 6-8 weeks, we are going to work on a project.
 
 
 Everyone need to study  git merge conflict.
+
 Decisions Needed
 
 ================
@@ -26,8 +27,8 @@ General Items
 
 =============
 
-Allocate two team members to Database schema.
+Allocate 2 team members to Database schema.
 
-Allocate two team members to draw E-R diagram.
+Allocate 1 team members to draw E-R diagram.
 
 Allocate every team members for their allocated User Interface (UI) for each functions.
